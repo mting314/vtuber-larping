@@ -1,28 +1,6 @@
-# Python
 __pycache__/
-*.py[cod]
-*$py.class
 .venv/
-env/
-venv/
-*.sqlite3
-*.db
-!vtuber_digest.db
-*.vtt
-data/
-logs/
-dist/
-.env
-
-# Pytest / Coverage
+.mypy_cache/
 .pytest_cache/
-.coverage
-htmlcov/
-
-# IDE / OS
-.vscode/
-.idea/
-# Cookies
+.ruff_cache/
 *cookies*.txt
-youtube_cookies.txt
-

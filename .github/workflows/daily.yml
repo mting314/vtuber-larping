@@ -1,0 +1,75 @@
+name: Daily digest
+
+on:
+  schedule:
+    - cron: "0 13 * * *" # 5am Pacific, after most streams have ended and been captioned
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: digest
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv run ruff check . && uv run ruff format --check . && uv run mypy digest.py tests && uv run pytest
+
+  publish:
+    needs: check
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: denoland/setup-deno@v2 # yt-dlp needs a JS runtime for YouTube
+
+      - uses: google-github-actions/auth@v2
+        if: github.event_name != 'push'
+        with:
+          credentials_json: ${{ secrets.GCP_VERTEX_SA_KEY }}
+
+      # Runs on the schedule and manual runs; a push only redeploys the site.
+      - name: Summarize new streams
+        id: digest
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          if [ -n "$COOKIES" ]; then
+            printf '%s' "$COOKIES" > "$RUNNER_TEMP/cookies.txt"
+            export YT_COOKIES="$RUNNER_TEMP/cookies.txt"
+          fi
+          uv run digest.py
+
+      - name: Commit new summaries
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/streams.json skipped.json
+          git diff --cached --quiet || (git commit -m "digest: $(date -u +%F)" && git pull --rebase && git push)
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Fail the run if the digest failed (GitHub emails you)
+        if: steps.digest.outcome == 'failure'
+        run: exit 1

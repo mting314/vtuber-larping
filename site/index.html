@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VTuber Digest</title>
+<style>
+  :root { --bg: #111318; --card: #1a1d24; --line: #2a2e38; --text: #e8e9ec; --muted: #9196a1; --accent: #f0a6ca; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px; }
+  header { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+  h1 { font-size: 17px; margin: 0; white-space: nowrap; }
+  h1 a { color: inherit; text-decoration: none; }
+  input { flex: 1; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 8px; color: var(--text); padding: 8px 12px; font: inherit; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; user-select: none; -webkit-user-select: none; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; padding-bottom: 12px; }
+  .pill { white-space: nowrap; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 13px; }
+  .pill.on { color: var(--bg); background: var(--accent); border-color: var(--accent); }
+  .card { display: flex; gap: 14px; width: 100%; padding: 12px 0; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
+  .card img { width: 168px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; flex: none; background: var(--card); }
+  .meta { color: var(--muted); font-size: 13px; }
+  .title { font-weight: 600; margin: 2px 0; }
+  .clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .tldr1 { color: var(--muted); font-size: 14px; }
+  .empty { color: var(--muted); padding: 32px 0; text-align: center; }
+  .back { color: var(--muted); font-size: 14px; text-decoration: none; }
+  .player { position: sticky; top: 0; z-index: 1; background: var(--bg); padding: 8px 0; }
+  #yt { width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; display: block; background: var(--card); }
+  h2 { font-size: 18px; margin: 12px 0 2px; }
+  ul.tldr { padding-left: 20px; margin: 12px 0 20px; }
+  .chapter { display: grid; grid-template-columns: 4.5em 1fr; gap: 10px; width: 100%; padding: 10px 6px; border-top: 1px solid var(--line); border-radius: 6px; }
+  .chapter:hover, .chapter.on { background: var(--card); }
+  .t { font-variant-numeric: tabular-nums; color: var(--accent); }
+  .chapter b { font-weight: 600; }
+  .chapter .text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  .chapter.on .text { -webkit-line-clamp: unset; }
+  .star { color: var(--accent); }
+  @media (max-width: 520px) { .card img { width: 120px; } main { padding: 12px; } }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const app = document.getElementById("app");
+let streams = [];
+let vtuber = "";
+let query = "";
+
+const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const hms = (t) => [Math.floor(t / 3600), Math.floor(t / 60) % 60, t % 60].map((n, i) => (i ? String(n).padStart(2, "0") : n)).join(":");
+const length = (t) => (t >= 3600 ? `${Math.floor(t / 3600)}h ${String(Math.floor(t / 60) % 60).padStart(2, "0")}m` : `${Math.floor(t / 60)}m`);
+const day = (d) => new Date(d + "T00:00:00Z").toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+const text = (s) => [s.title, ...s.tldr, ...s.chapters.flatMap((c) => [c.title, c.summary])].join(" ").toLowerCase();
+
+function list() {
+  const names = [...new Set(streams.map((s) => s.vtuber))];
+  const shown = streams.filter((s) => (!vtuber || s.vtuber === vtuber) && (!query || text(s).includes(query)));
+  app.innerHTML = `
+    <header><h1><a href="#">VTuber Digest</a></h1><input id="q" type="search" placeholder="Search" value="${esc(query)}"></header>
+    <div class="pills">${["", ...names].map((n) => `<button class="pill ${n === vtuber ? "on" : ""}" data-v="${esc(n)}">${n ? esc(n) : "All"}</button>`).join("")}</div>
+    ${shown.map((s) => `
+      <a class="card" href="#${s.id}">
+        <img src="https://i.ytimg.com/vi/${s.id}/mqdefault.jpg" alt="" loading="lazy">
+        <div>
+          <div class="meta">${esc(s.vtuber)} · ${day(s.date)} · ${length(s.duration)}</div>
+          <div class="title clamp">${esc(s.title)}</div>
+          <div class="tldr1 clamp">${esc(s.tldr[0] || "")}</div>
+        </div>
+      </a>`).join("") || `<div class="empty">No streams match.</div>`}`;
+  const q = document.getElementById("q");
+  q.oninput = () => { query = q.value.toLowerCase(); list(); document.getElementById("q").focus(); };
+  app.querySelectorAll(".pill").forEach((b) => (b.onclick = () => { vtuber = b.dataset.v; list(); }));
+}
+
+function detail(s) {
+  player = null;
+  app.innerHTML = `
+    <a class="back" href="#">← All streams</a>
+    <h2>${esc(s.title)}</h2>
+    <div class="meta">${esc(s.vtuber)} · ${day(s.date)} · ${length(s.duration)}</div>
+    <div class="player"><div id="yt"></div></div>
+    <ul class="tldr">${s.tldr.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
+    ${s.chapters.map((c) => `
+      <button class="chapter" data-t="${c.t}">
+        <span class="t">${hms(c.t)}</span>
+        <span class="text">${c.best ? '<span class="star">★</span> ' : ""}${c.title ? `<b>${esc(c.title)}</b> · ` : ""}${esc(c.summary)}</span>
+      </button>`).join("")}`;
+  ytReady.then(() => { player = new YT.Player("yt", { videoId: s.id, playerVars: { rel: 0 } }); });
+  app.querySelectorAll(".chapter").forEach((b) => (b.onclick = () => {
+    app.querySelectorAll(".chapter.on").forEach((x) => x.classList.remove("on"));
+    b.classList.add("on");
+    player?.seekTo?.(Number(b.dataset.t), true);
+    player?.playVideo?.();
+  }));
+  window.scrollTo(0, 0);
+}
+
+// YouTube's IFrame API: load once, then make a player per stream page.
+let player = null;
+const ytReady = new Promise((resolve) => (window.onYouTubeIframeAPIReady = resolve));
+document.head.append(Object.assign(document.createElement("script"), { src: "https://www.youtube.com/iframe_api" }));
+
+let listScroll = 0;
+function route() {
+  const s = streams.find((x) => x.id === location.hash.slice(1));
+  if (s) { listScroll = window.scrollY; detail(s); } else { list(); window.scrollTo(0, listScroll); }
+}
+
+fetch("streams.json", { cache: "no-cache" }).then((r) => r.json()).then((data) => { streams = data; route(); });
+window.onhashchange = route;
+</script>
+</body>
+</html>
