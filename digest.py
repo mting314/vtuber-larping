@@ -266,7 +266,8 @@ def main(ids: list[str]) -> int:
                 assert_never(result)
         save(streams, skipped)  # keep progress even if a later video crashes
     if blocked:
-        print("YouTube is asking us to sign in. Refresh the YT_COOKIES secret (see README).")
+        # "::error::" shows up on the GitHub run page and in the failure email
+        print("::error::YouTube is asking us to sign in. Refresh the YT_COOKIES secret (see README).")
         return 1
     return 0
 
