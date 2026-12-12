@@ -1,5 +1,110 @@
 [
  {
+  "id": "kCNnlXUzz0g",
+  "vtuber": "Ironmouse",
+  "title": "Ironmouse Goes To Twitchcon..",
+  "date": "2026-12-12",
+  "duration": 10181,
+  "tldr": [
+   "Ironmouse explored TwitchCon's Artist Alley, going on a massive shopping spree for posters, standees, and custom keychains.",
+   "She met with several community artists and fellow streamers, including a visit to Techi's booth for exclusive \"Sexy Candy\" merch.",
+   "Her tech lead, Rob, held a Q&A session about the stream's technical setup and their team's history during a mid-stream break.",
+   "The stream concluded with a major announcement at the Immune Deficiency Foundation booth regarding a new documentary titled \"Vessels\" featuring Ironmouse."
+  ],
+  "chapters": [
+   {
+    "t": 1,
+    "title": "TwitchCon Merch Booth Tour",
+    "summary": "Ironmouse opens the stream at her official merch pop-up booth at TwitchCon. She showcases the available happy coats, pins, and exclusive postcards that include concert ticket codes.",
+    "best": false
+   },
+   {
+    "t": 354,
+    "title": "Entering the Artist Alley",
+    "summary": "Ironmouse begins her walk through the art gallery to see local artists. She immediately spots Resident Evil art and starts her shopping spree.",
+    "best": false
+   },
+   {
+    "t": 364,
+    "title": "A Kiss for Leon Kennedy",
+    "summary": "At Journey Bunny's booth, Ironmouse buys multiple Leon Kennedy prints. She earns a \"kiss\" sticker and has Rob place it strategically on Leon's chest.",
+    "best": true
+   },
+   {
+    "t": 724,
+    "title": "Glowing Art and Standees",
+    "summary": "Ironmouse admires Sam Creston's blacklight-reactive screen prints and picks up a Pegasus piece. She also buys \"following eye\" acrylic standees of herself and Vitchy Bon.",
+    "best": false
+   },
+   {
+    "t": 1102,
+    "title": "Mao Mao and Digital Circus",
+    "summary": "Ironmouse meets artists Grace and Yangos, the latter of whom is also Puerto Rican. She purchases several posters including Apothecary Diaries and Digital Circus themes.",
+    "best": false
+   },
+   {
+    "t": 1525,
+    "title": "Fictional World Travel Posters",
+    "summary": "Ironmouse visits David's booth, featuring travel posters for fictional locations. She picks up stylized prints for BioShock's Rapture, Fallout's New Vegas, and Bloodborne's Yharnam.",
+    "best": true
+   },
+   {
+    "t": 2246,
+    "title": "High Quality One Piece Acrylics",
+    "summary": "Ironmouse is stunned by Sudo's $4,500 original Luffy canvas. While she skips the original, she buys and gets a signed embossed acrylic version of the same art.",
+    "best": true
+   },
+   {
+    "t": 2955,
+    "title": "Ironmouse Merch Overload",
+    "summary": "Ironmouse finds a booth stocked with her own fan-made merch. She buys out their remaining tote bags, pins, and keychains featuring her various models.",
+    "best": false
+   },
+   {
+    "t": 3052,
+    "title": "Rob’s Behind the Scenes Q&A",
+    "summary": "While Ironmouse takes a break, Rob chats with the audience about the technical challenges of the mobile rig. He explains how he met Ironmouse and the roles of their team members like Panini and Roxy.",
+    "best": true
+   },
+   {
+    "t": 4592,
+    "title": "Signed Decora Prints",
+    "summary": "After returning from her break, Ironmouse finds a signed print of her Decora model. She continues to meet fans and fellow artists while navigating the convention floor.",
+    "best": false
+   },
+   {
+    "t": 5257,
+    "title": "Shopping for Michi",
+    "summary": "At the Nyamen Ramen booth, Ironmouse finds soft shirts she loves. She decides to buy matching oversized shirts for herself and Michi to sleep in.",
+    "best": false
+   },
+   {
+    "t": 6369,
+    "title": "Tino's Booth and Comfy Clothes",
+    "summary": "Ironmouse chats with artist Tino about her preference for oversized clothing. She buys more shirts, expressing her desire to not be \"perceived\" in public.",
+    "best": false
+   },
+   {
+    "t": 6889,
+    "title": "Custom Hooks for Bubi",
+    "summary": "Ironmouse discovers high-end rosewood crochet hooks. She spends $120 to get a premium set as a future gift for Bubi.",
+    "best": false
+   },
+   {
+    "t": 7906,
+    "title": "Muscle-myroll and Techi’s Booth",
+    "summary": "Ironmouse finds hilarious \"Buff Cinnamoroll\" keychains before heading to Techi's booth. She goes on a massive haul for skateboards, \"Sexy Candy\" standees, and gacha tokens.",
+    "best": true
+   },
+   {
+    "t": 9726,
+    "title": "IDF Documentary Announcement",
+    "summary": "Ironmouse visits the Immune Deficiency Foundation booth to reveal she is featured in a new documentary titled \"Vessels.\" The film explores the lives of artists living with immune deficiencies.",
+    "best": true
+   }
+  ]
+ },
+ {
   "id": "PtF1IqMSMVI",
   "vtuber": "Kobo Kanaeru",
   "title": "【#KOBORNDAY2026】Noodles party on my birthday for a LONG, HEALTHY, and SMOOTH LIFE !!",
@@ -460,6 +565,135 @@
     "title": "Letters from the Future",
     "summary": "The stream concludes with Shiori reading messages from fans sent via the Letters from the Future project, touching on community and personal growth.",
     "best": true
+   }
+  ]
+ },
+ {
+  "id": "KAifSG28SI4",
+  "vtuber": "Ironmouse",
+  "title": "Ironmouse Teaches Jackscepticeye How To Be a Vtuber..",
+  "date": "2026-12-06",
+  "duration": 7407,
+  "tldr": [
+   "Ironmouse helps Jacksepticeye debut his new VTuber persona, \"The Gaelic Gladiator,\" a model inspired by Dark Souls and Berserk.",
+   "She teaches him the ropes of VTuber etiquette, including the \"feet first\" reveal strategy and how to use toggles like his \"masculine sweat.\"",
+   "Between reveals, they discuss Ironmouse's nine-year career history, the transition from corporate to independent streaming, and their shared cultural experiences growing up Catholic.",
+   "The stream concludes as a successful fundraiser for Make-A-Wish and a celebration of high-quality model artistry by Cavalier, Epibbe, and Reme."
+  ],
+  "chapters": [
+   {
+    "t": 0,
+    "title": "Waiting for the Gladiator",
+    "summary": "Ironmouse prepares chat for the big debut and discusses the artist commissions involved in Jacksepticeye's model.",
+    "best": false
+   },
+   {
+    "t": 852,
+    "title": "Enter the Gaelic Gladiator",
+    "summary": "Jacksepticeye joins the stream as his new persona and begins his VTuber etiquette training with Ironmouse.",
+    "best": false
+   },
+   {
+    "t": 916,
+    "title": "The Feet First Etiquette",
+    "summary": "Ironmouse explains the importance of revealing a model from the feet up to build anticipation and appease the \"feet people\" in chat.",
+    "best": true
+   },
+   {
+    "t": 1050,
+    "title": "John Dark Souls Inspiration",
+    "summary": "Jack credits Epibbe and Cavalier for his warrior model, which was inspired by Berserk and the Dark Souls aesthetic.",
+    "best": false
+   },
+   {
+    "t": 1253,
+    "title": "Sam the Septic Eye",
+    "summary": "The reveal highlights Sam the Septic Eye living in a 3D lantern and Jack's tattered, battle-worn warrior cape.",
+    "best": false
+   },
+   {
+    "t": 1620,
+    "title": "Beards and Masculine Sweat",
+    "summary": "The duo explores the model's rugged facial hair and a toggle that allows him to appear \"masculinely sweaty\" from battle.",
+    "best": true
+   },
+   {
+    "t": 1980,
+    "title": "Make-A-Wish Charity Talk",
+    "summary": "Jack takes over the stream solo to talk about the Make-A-Wish foundation and his charity goals while Ironmouse takes a break.",
+    "best": false
+   },
+   {
+    "t": 2380,
+    "title": "The Full Face Reveal",
+    "summary": "The full face reveal finally showcases Jack's chiseled jawline, glowing eyes, and custom warrior fangs.",
+    "best": true
+   },
+   {
+    "t": 2491,
+    "title": "Toggles and Chibi Forms",
+    "summary": "Ironmouse demonstrates her different toggles, leading to a conversation about model size and her actual real-life height.",
+    "best": false
+   },
+   {
+    "t": 3097,
+    "title": "The Lore of Rodri",
+    "summary": "Jack improvises character lore about a rival brother named Rodri and a sword that is supposedly heavier than a mountain.",
+    "best": true
+   },
+   {
+    "t": 3400,
+    "title": "Plasma and Personal Journeys",
+    "summary": "Ironmouse opens up about her health journey with CVID and why plasma donation is a cause near and dear to her heart.",
+    "best": false
+   },
+   {
+    "t": 3874,
+    "title": "Irish and Puerto Rican Catholicism",
+    "summary": "The streamers bond over their shared experiences growing up in strict Catholic households and their funny childhood confession stories.",
+    "best": false
+   },
+   {
+    "t": 4152,
+    "title": "Independent VTuber History",
+    "summary": "Ironmouse reflects on her nine years in the industry and the fear she felt when transitioning from corporate to independent status.",
+    "best": true
+   },
+   {
+    "t": 4704,
+    "title": "Future Drum Collaboration",
+    "summary": "Jack discusses his drumming background, prompting Ironmouse to invite him to play on her future musical projects.",
+    "best": false
+   },
+   {
+    "t": 4920,
+    "title": "Island Life and Coquito",
+    "summary": "The conversation turns to Puerto Rican culture, including Coquito recipes and the island heat that almost defeated CDawgVA.",
+    "best": false
+   },
+   {
+    "t": 5772,
+    "title": "Height and Booster Seats",
+    "summary": "Ironmouse admits she is actually 4'10\" and laughs about her feet dangling off chairs during holiday dinners.",
+    "best": true
+   },
+   {
+    "t": 6001,
+    "title": "Berserk and Horror Fandom",
+    "summary": "The duo shares their mutual love for the Berserk manga and classic horror franchises like Evil Dead and Chucky.",
+    "best": false
+   },
+   {
+    "t": 6476,
+    "title": "The Gladiator's Farewell",
+    "summary": "Jack gives his final farewells to the community, thanking Ironmouse and the artists for a memorable debut.",
+    "best": false
+   },
+   {
+    "t": 6988,
+    "title": "Subathon Reflections",
+    "summary": "Ironmouse winds down the stream by telling her fans that she isn't planning to host another subathon for a very long time.",
+    "best": false
    }
   ]
  },
@@ -1106,6 +1340,112 @@
     "title": "Apparel and Final Reveal",
     "summary": "The stream concludes with a showcase of the official hoodies and shirts designed to protect the wearer from 'thirsty eyes.'",
     "best": true
+   }
+  ]
+ },
+ {
+  "id": "rqIx_AXFpkk",
+  "vtuber": "Ironmouse",
+  "title": "Ironmouse Goes Ghost Hunting With Buffpup, Candii, & More!",
+  "date": "2026-11-16",
+  "duration": 27781,
+  "tldr": [
+   "Ironmouse explored the massive Trans-Allegheny Lunatic Asylum alongside Buffpup and Candi in a massive IRL ghost hunt.",
+   "The crew toured the Kirkbride building, medical center, and forensics units, learning about the asylum's dark history of lobotomies and overpopulation.",
+   "The group used specialized ghost-hunting equipment like Rem-pods and SLS cameras, experiencing several unexplained sounds and shadow movements.",
+   "A major highlight included Ironmouse 'sacrificing' a Cinnamoroll plushie as an offering to a child spirit named Emily.",
+   "The stream concluded with a solo investigation segment where the streamers braved the most active wards alone in the dark."
+  ],
+  "chapters": [
+   {
+    "t": 13,
+    "title": "Arrival at the Asylum",
+    "summary": "Ironmouse, Buffpup, and Candi gather outside the historic Trans-Allegheny Lunatic Asylum, discussing the eerie atmosphere and the 'female diseases' once treated there.",
+    "best": false
+   },
+   {
+    "t": 1080,
+    "title": "The Committal Forms",
+    "summary": "The group receives historical committal forms from the guides; Ironmouse is hilariously assigned 'deranged masturbation' as her reason for being committed.",
+    "best": true
+   },
+   {
+    "t": 1532,
+    "title": "The Criminally Insane Ward",
+    "summary": "Guide Zach leads the crew into Ward D, explaining how violent offenders who pled insanity were housed in crowded, high-security conditions.",
+    "best": false
+   },
+   {
+    "t": 2345,
+    "title": "Hydrotherapy and Procedures",
+    "summary": "The group enters the original procedure room, where investigators frequently report hearing the disembodied screams of past patients.",
+    "best": false
+   },
+   {
+    "t": 3106,
+    "title": "History of the Lobotomy",
+    "summary": "Ironmouse learns the gruesome details of Dr. Walter Freeman's ice pick lobotomies and visits the ward where patients were left to recover.",
+    "best": true
+   },
+   {
+    "t": 4860,
+    "title": "Searching for Lily",
+    "summary": "The crew visits a ward haunted by a spirit named Lily, debating whether the ghost is a child or an adult with a child-like mindset.",
+    "best": false
+   },
+   {
+    "t": 6344,
+    "title": "The Stabbing Bathroom",
+    "summary": "Zach recounts a brutal 1970s patient murder that took place in a bathroom, noting that the resident ghost surprisingly loves Johnny Cash.",
+    "best": true
+   },
+   {
+    "t": 8542,
+    "title": "The Creeper Hallway",
+    "summary": "Ironmouse explores the fourth floor to find the 'Creeper,' a shadow entity known for crawling along the floors and walls of the ward.",
+    "best": false
+   },
+   {
+    "t": 13052,
+    "title": "The Medical Center Tour",
+    "summary": "The streamers move to the separate medical building, which houses the dentist's office, X-ray rooms, and the main surgery theaters.",
+    "best": false
+   },
+   {
+    "t": 13737,
+    "title": "Mummies and the Morgue",
+    "summary": "The group visits the morgue and hears a bizarre historical account of a farmer who bought bodies from the asylum to practice mummification.",
+    "best": false
+   },
+   {
+    "t": 13945,
+    "title": "Aggressive Spirits in the Attic",
+    "summary": "The investigation intensifies in the medical attic, where Zach describes a terrifying encounter with an aggressive shadow that once swarmed him.",
+    "best": true
+   },
+   {
+    "t": 16887,
+    "title": "High-Tech Ghost Hunting",
+    "summary": "Ironmouse and Buffpup set up Rem-pods, cat balls, and spirit boxes, attempting to provoke a vocal response from the nearby entities.",
+    "best": false
+   },
+   {
+    "t": 21933,
+    "title": "The Cinnamoroll Sacrifice",
+    "summary": "In a dramatic community moment, chat votes to have Ironmouse sacrifice a Cinnamoroll plushie as a permanent gift for the ghost Emily.",
+    "best": true
+   },
+   {
+    "t": 25282,
+    "title": "The Solo Investigation",
+    "summary": "The crew splits up to spend time alone in the most haunted wards, with Ironmouse braving the darkness while communicating with the guide via walkie-talkie.",
+    "best": true
+   },
+   {
+    "t": 27390,
+    "title": "Final Thoughts and Fog",
+    "summary": "The group reunites in the heavy West Virginia fog to recap their favorite scares and thank the guides for the massive investigation.",
+    "best": false
    }
   ]
  },
